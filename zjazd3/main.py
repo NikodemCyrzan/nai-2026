@@ -125,6 +125,9 @@ if __name__ == '__main__':
     if not isinstance(name, str):
         raise TypeError(f"user name must be a string, got {type(name).__name__}")
 
-    best, worst = find_best_and_worst(load_dataset("./dataset.csv"), "Nikodem Cyrzan")
+    d = load_dataset("./dataset.csv")
+    print(compare_users(find_user(d, "Kacper Krasowski"), find_user(d, "Nikodem Cyrzan")))
+
+    best, worst = find_best_and_worst(load_dataset("./dataset.csv"), name)
     print("Polecane:", best)
     print("Do unikania:", worst)
