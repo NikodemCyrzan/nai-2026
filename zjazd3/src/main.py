@@ -1,5 +1,7 @@
-import csv
+from __future__ import annotations
+from typing import TYPE_CHECKING
 from dataclasses import dataclass
+import csv
 from pathlib import Path
 
 import numpy as np
@@ -42,15 +44,6 @@ class User:
     def score_values(self) -> npt.NDArray[np.int16]:
         return np.asarray(self.scores["score"], dtype=np.int16)
 
-    def __str__(self) -> str:
-        filmy_txt = "\n  ".join(
-            f"- {row['name']}: {row['score']}" for row in self.scores
-        )
-        return (
-            f"Użytkownik: {self.name} (ocenione filmy:"
-            f" {len(self.scores)})\n  {filmy_txt}"
-        )
-
 
 def euclidean_distance(v0: npt.NDArray[np.int16], v1: npt.NDArray[np.int16]) -> float:
     """Distance between n-dimensional vectors"""
@@ -66,9 +59,6 @@ def compare_users(user0: User, user1: User) -> float:
 
     v0 = user0.score_values[idx0]
     v1 = user1.score_values[idx1]
-
-    if user1.name == "Piotr Treder":
-        print(v0, v1, euclidean_distance(v0, v1))
 
     return euclidean_distance(v0, v1)
 
@@ -121,13 +111,26 @@ def find_best_and_worst(
 
 
 if __name__ == '__main__':
-    name = input("Podaj imię użytkownika: ")
-    if not isinstance(name, str):
-        raise TypeError(f"user name must be a string, got {type(name).__name__}")
+    d = load_dataset("dataset.csv")
 
-    d = load_dataset("./dataset.csv")
-    print(compare_users(find_user(d, "Kacper Krasowski"), find_user(d, "Nikodem Cyrzan")))
+    print("Użytkownicy:")
+    for i, user in enumerate(d):
+        print(f"  {i}: {user.name}")
 
-    best, worst = find_best_and_worst(load_dataset("./dataset.csv"), name)
-    print("Polecane:", best)
-    print("Do unikania:", worst)
+    num = input("Podaj numer użytkownika: ")
+
+    if not num.isdigit() or int(num) < 0 or int(num) >= len(d):
+        print("Niepoprawny numer użytkownika.")
+        exit(1)
+
+    name = d[int(num)].name
+    best, worst = find_best_and_worst(d, name)
+
+    print("Dla użytkownika:", name)
+    print("- Polecane:")
+    for i, title in enumerate(best, start=1):
+        print(f"  {i}: {title}")
+
+    print("- Do unikania:")
+    for i, title in enumerate(worst, start=1):
+        print(f"  {i}: {title}")
