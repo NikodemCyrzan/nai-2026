@@ -1,10 +1,14 @@
+from pathlib import Path
+
 import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 
-from dataset_parser import DATASETS, load_dataset
+from zjazd4.data.dataset_parser import DATASETS, load_dataset
+
+RESULTS_DIR = Path(__file__).resolve().parents[1] / "results"
 
 
 def pca_2d(features):
@@ -50,8 +54,9 @@ def main():
         plot_axis.legend()
 
     figure.tight_layout()
-    figure.savefig("datasets_pca.png", dpi=120)
-    print("Saved datasets_pca.png")
+    RESULTS_DIR.mkdir(exist_ok=True)
+    figure.savefig(RESULTS_DIR / "datasets_pca.png", dpi=120)
+    print(f"Saved {RESULTS_DIR / 'datasets_pca.png'}")
 
 
 if __name__ == "__main__":

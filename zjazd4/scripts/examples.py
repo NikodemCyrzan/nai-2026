@@ -1,6 +1,6 @@
-from dataset_parser import load_dataset, train_test_split
-from decision_tree import DecisionTree
-from svm import SVM
+from zjazd4.data.dataset_parser import load_dataset, train_test_split
+from zjazd4.models.decision_tree import DecisionTree
+from zjazd4.models.svm import SVM
 
 CLASS_NAMES = {
     "housing": ("below median price", "above median price"),

@@ -1,7 +1,7 @@
-from dataset_parser import DATASETS, load_dataset, train_test_split
-from decision_tree import DecisionTree
-from metrics import classification_metrics
-from svm import SVM
+from zjazd4.data.dataset_parser import DATASETS, load_dataset, train_test_split
+from zjazd4.evaluation.metrics import classification_metrics
+from zjazd4.models.decision_tree import DecisionTree
+from zjazd4.models.svm import SVM
 
 SVM_CONFIGS = [
     ("linear", {"kernel": "linear", "C": 1.0}),

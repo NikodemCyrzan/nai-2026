@@ -13,14 +13,14 @@ accuracy, precision, recall, F1 oraz macierz pomyłek.
 | Boston housing (ze [standardowych zbiorów ML](https://machinelearningmastery.com/standard-machine-learning-datasets/)) | https://raw.githubusercontent.com/jbrownlee/Datasets/master/housing.data | `MEDV` podzielone medianą: cena powyżej (1) lub poniżej (0) mediany. 506 wierszy, 13 cech |
 | Sleep Health and Lifestyle (10000 osób) | https://www.kaggle.com/datasets/vedauv/sleep-health-and-lifestyle-10000-people | przewidywanie `sleep_disorder` (0/1). 10000 wierszy, 30 cech po kodowaniu one-hot |
 
-Linki znajdują się również w `dataset_parser.py`. Kolumny tekstowe są kodowane one-hot,
+Linki znajdują się również w `data/dataset_parser.py`. Kolumny tekstowe są kodowane one-hot,
 podział na zbiór uczący i testowy to 80/20 (stałe ziarno losowania).
 
 ## Wizualizacja danych
 
 Rzut PCA obu zbiorów na dwa wymiary:
 
-![Wizualizacja danych](datasets_pca.png)
+![Wizualizacja danych](results/datasets_pca.png)
 
 ## Przygotowanie projektu
 
@@ -58,52 +58,63 @@ Potrzebny jest Python 3.10 lub nowszy.
    pip install -r requirements.txt
    ```
 
+5. Wróć do katalogu głównego repozytorium, aby uruchamiać skrypty jako moduły:
+
+   ```bash
+   cd ..
+   ```
+
 ## Uruchomienie
 
-Wybór zbioru danych i metody z menu:
+Uruchom program z katalogu głównego repozytorium. Z menu wybierz zbiór danych oraz metodę:
 
 ```bash
-python main.py
-```
-
-albo przez argumenty. `--dataset` przyjmuje `housing` lub `sleep`, a `--method` przyjmuje `decision-tree-entropy`,
-`decision-tree-gini`, `svm-linear`, `svm-poly` lub `svm-rbf`:
-
-```bash
-python main.py --dataset sleep --method svm-rbf
+python -m zjazd4.scripts.main
 ```
 
 Pozostałe skrypty:
 
 ```bash
-python visualize.py    # zapisuje datasets_pca.png
-python examples.py     # klasyfikacja przykładowych danych wejściowych (wynik w examples_output.txt)
-python experiments.py  # porównanie drzew i kerneli SVM (wynik w experiments_output.md)
+python -m zjazd4.scripts.visualize    # zapisuje zjazd4/results/datasets_pca.png
+python -m zjazd4.scripts.examples     # klasyfikacja przykładów w terminalu
+python -m zjazd4.scripts.experiments  # porównanie modeli w terminalu
 ```
 
 ## Struktura projektu
 
-- `main.py` - wybór zbioru i metody, uczenie, wyświetlenie metryk,
-- `dataset_parser.py` - wczytywanie CSV, kodowanie cech, podział uczący/testowy,
-- `decision_tree.py` - drzewo decyzyjne (`criterion="entropy"` lub `"gini"`),
-- `svm.py` - SVM (`SVC` ze scikit-learn ze standaryzacją cech),
-- `metrics.py` - accuracy, precision, recall, F1, macierz pomyłek,
-- `visualize.py` - wizualizacja danych (`datasets_pca.png`),
-- `examples.py` - wywołanie klasyfikatorów na przykładowych danych (`examples_output.txt`),
-- `experiments.py` - eksperymenty z głębokością drzewa i kernelami SVM (`experiments_output.md`),
-- `datasets/` - pliki CSV.
+```text
+zjazd4/
+├── data/
+│   ├── dataset_parser.py
+│   └── datasets/
+├── models/
+│   ├── decision_tree.py
+│   └── svm.py
+├── evaluation/
+│   └── metrics.py
+├── scripts/
+│   ├── main.py
+│   ├── examples.py
+│   ├── experiments.py
+│   └── visualize.py
+├── results/
+│   ├── datasets_pca.png
+│   ├── examples_output.txt
+│   └── experiments_output.md
+└── requirements.txt
+```
 
 ## Entropia a Gini i głębokość drzewa
 
 Zadanie odwołuje się do artykułu *Analysis of Depth of Entropy and GINI Index Based Decision Trees for Predicting Diabetes*.
-Oba kryteria dają bardzo podobne wyniki (patrz `experiments_output.md`) i żadne nie jest konsekwentnie lepsze.
+Oba kryteria dają bardzo podobne wyniki (patrz `results/experiments_output.md`) i żadne nie jest konsekwentnie lepsze.
 Większe znaczenie ma głębokość: przy głębokości 20 dokładność na zbiorze uczącym dochodzi do ok. 1.0,
 a na testowym spada (sleep: ok. 0.84 dla głębokości 3-5 i ok. 0.76 dla 20), więc głębokie drzewa się przeuczają.
 Najlepiej generalizują płytkie drzewa (3-5).
 
 ## Kernele SVM i ich wpływ na klasyfikację
 
-Wyniki pochodzą z `experiments_output.md` (jeden losowy podział, więc różnice rzędu 1-2 punktów to szum,
+Wyniki pochodzą z `results/experiments_output.md` (jeden losowy podział, więc różnice rzędu 1-2 punktów to szum,
 a zbiór housing ma tylko 101 wierszy testowych).
 
 - **Linear** (`C` = 0.01 / 1 / 100): praktycznie identyczne wyniki. Najlepszy SVM na zbiorze sleep
