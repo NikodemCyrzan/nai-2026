@@ -1,0 +1,21 @@
+=== housing ===
+Sample 1: true class = above median price
+  Decision tree (gini): above median price
+  SVM (rbf): above median price
+Sample 2: true class = below median price
+  Decision tree (gini): below median price
+  SVM (rbf): below median price
+Sample 3: true class = above median price
+  Decision tree (gini): above median price
+  SVM (rbf): above median price
+
+=== sleep ===
+Sample 1: true class = no sleep disorder
+  Decision tree (gini): no sleep disorder
+  SVM (rbf): no sleep disorder
+Sample 2: true class = no sleep disorder
+  Decision tree (gini): no sleep disorder
+  SVM (rbf): no sleep disorder
+Sample 3: true class = sleep disorder
+  Decision tree (gini): sleep disorder
+  SVM (rbf): sleep disorder
