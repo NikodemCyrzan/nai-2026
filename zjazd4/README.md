@@ -6,6 +6,10 @@ Program uczy dwa klasyfikatory - drzewo decyzyjne (kryterium entropii lub Gini) 
 (kernel `linear`, `poly` lub `rbf`) - na wybranym zbiorze danych i wyświetla metryki jakości klasyfikacji:
 accuracy, precision, recall, F1 oraz macierz pomyłek.
 
+## Demo
+
+![Podgląd działania programu](demo.gif)
+
 ## Zbiory danych
 
 | Zbiór | Źródło | Zadanie |
