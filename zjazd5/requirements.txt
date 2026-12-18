@@ -1,0 +1,7 @@
+# PyTorch with CUDA 13.0 (NVIDIA GPU); it also runs on CPU when there is no GPU
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.14.1
+keras==3.16.0
+numpy==2.5.5
+matplotlib==3.11.2
+scikit-learn==1.10.0

@@ -1,0 +1,151 @@
+CIFAR10 animals: 30000 train / 6000 test images (32, 32, 3), classes: bird, cat, deer, dog, frog, horse
+
+Epoch   1: loss = 1.6950, accuracy = 0.3039, val_loss = 1.8812, val_accuracy = 0.2380
+Epoch   2: loss = 1.4147, accuracy = 0.4395, val_loss = 1.2373, val_accuracy = 0.5137
+Epoch   3: loss = 1.2887, accuracy = 0.4957, val_loss = 1.3441, val_accuracy = 0.4873
+Epoch   4: loss = 1.2027, accuracy = 0.5384, val_loss = 1.0534, val_accuracy = 0.6067
+Epoch   5: loss = 1.1235, accuracy = 0.5755, val_loss = 0.9464, val_accuracy = 0.6533
+Epoch   6: loss = 1.0519, accuracy = 0.6123, val_loss = 0.8801, val_accuracy = 0.6630
+Epoch   7: loss = 0.9936, accuracy = 0.6357, val_loss = 0.8897, val_accuracy = 0.6737
+Epoch   8: loss = 0.9396, accuracy = 0.6610, val_loss = 0.8005, val_accuracy = 0.7163
+Epoch   9: loss = 0.9052, accuracy = 0.6732, val_loss = 0.9167, val_accuracy = 0.6790
+Epoch  10: loss = 0.8601, accuracy = 0.6953, val_loss = 0.6396, val_accuracy = 0.7683
+Epoch  11: loss = 0.8204, accuracy = 0.7083, val_loss = 0.8814, val_accuracy = 0.6873
+Epoch  12: loss = 0.7908, accuracy = 0.7245, val_loss = 0.6591, val_accuracy = 0.7570
+Epoch  13: loss = 0.7594, accuracy = 0.7351, val_loss = 0.6222, val_accuracy = 0.7783
+Epoch  14: loss = 0.7198, accuracy = 0.7475, val_loss = 0.6978, val_accuracy = 0.7583
+Epoch  15: loss = 0.7103, accuracy = 0.7530, val_loss = 0.5635, val_accuracy = 0.8043
+Epoch  16: loss = 0.6841, accuracy = 0.7628, val_loss = 0.6993, val_accuracy = 0.7573
+Epoch  17: loss = 0.6647, accuracy = 0.7707, val_loss = 0.5622, val_accuracy = 0.8013
+Epoch  18: loss = 0.6491, accuracy = 0.7728, val_loss = 0.5812, val_accuracy = 0.7970
+Epoch  19: loss = 0.6300, accuracy = 0.7807, val_loss = 0.6206, val_accuracy = 0.7853
+Epoch  20: loss = 0.6243, accuracy = 0.7820, val_loss = 0.5340, val_accuracy = 0.8060
+Epoch  21: loss = 0.6093, accuracy = 0.7869, val_loss = 0.5425, val_accuracy = 0.8140
+Epoch  22: loss = 0.5858, accuracy = 0.7970, val_loss = 0.6473, val_accuracy = 0.7747
+Epoch  23: loss = 0.5833, accuracy = 0.7990, val_loss = 0.5954, val_accuracy = 0.8053
+Epoch  24: loss = 0.5279, accuracy = 0.8152, val_loss = 0.4437, val_accuracy = 0.8427
+Epoch  25: loss = 0.5122, accuracy = 0.8240, val_loss = 0.4500, val_accuracy = 0.8403
+Epoch  26: loss = 0.4946, accuracy = 0.8293, val_loss = 0.4532, val_accuracy = 0.8393
+Epoch  27: loss = 0.4827, accuracy = 0.8323, val_loss = 0.4377, val_accuracy = 0.8470
+Epoch  28: loss = 0.4823, accuracy = 0.8333, val_loss = 0.4272, val_accuracy = 0.8543
+Epoch  29: loss = 0.4737, accuracy = 0.8339, val_loss = 0.4746, val_accuracy = 0.8407
+Epoch  30: loss = 0.4642, accuracy = 0.8396, val_loss = 0.4208, val_accuracy = 0.8563
+Epoch  31: loss = 0.4615, accuracy = 0.8413, val_loss = 0.4516, val_accuracy = 0.8483
+Epoch  32: loss = 0.4514, accuracy = 0.8444, val_loss = 0.4075, val_accuracy = 0.8587
+Epoch  33: loss = 0.4430, accuracy = 0.8460, val_loss = 0.4238, val_accuracy = 0.8570
+Epoch  34: loss = 0.4446, accuracy = 0.8475, val_loss = 0.4040, val_accuracy = 0.8633
+Epoch  35: loss = 0.4422, accuracy = 0.8467, val_loss = 0.4325, val_accuracy = 0.8543
+Epoch  36: loss = 0.4348, accuracy = 0.8510, val_loss = 0.4111, val_accuracy = 0.8593
+Epoch  37: loss = 0.4243, accuracy = 0.8518, val_loss = 0.4552, val_accuracy = 0.8487
+Epoch  38: loss = 0.4068, accuracy = 0.8567, val_loss = 0.3882, val_accuracy = 0.8700
+Epoch  39: loss = 0.4010, accuracy = 0.8593, val_loss = 0.3828, val_accuracy = 0.8693
+Epoch  40: loss = 0.3935, accuracy = 0.8612, val_loss = 0.3845, val_accuracy = 0.8663
+Epoch  41: loss = 0.3861, accuracy = 0.8629, val_loss = 0.3931, val_accuracy = 0.8680
+Epoch  42: loss = 0.3847, accuracy = 0.8666, val_loss = 0.3860, val_accuracy = 0.8733
+Epoch  43: loss = 0.3758, accuracy = 0.8704, val_loss = 0.3707, val_accuracy = 0.8743
+Epoch  44: loss = 0.3634, accuracy = 0.8726, val_loss = 0.3749, val_accuracy = 0.8740
+Epoch  45: loss = 0.3607, accuracy = 0.8723, val_loss = 0.3865, val_accuracy = 0.8670
+Epoch  46: loss = 0.3635, accuracy = 0.8741, val_loss = 0.3754, val_accuracy = 0.8760
+Epoch  47: loss = 0.3569, accuracy = 0.8762, val_loss = 0.3620, val_accuracy = 0.8773
+Epoch  48: loss = 0.3533, accuracy = 0.8767, val_loss = 0.3642, val_accuracy = 0.8793
+Epoch  49: loss = 0.3515, accuracy = 0.8753, val_loss = 0.3640, val_accuracy = 0.8807
+Epoch  50: loss = 0.3476, accuracy = 0.8774, val_loss = 0.3651, val_accuracy = 0.8817
+Epoch  51: loss = 0.3485, accuracy = 0.8773, val_loss = 0.3601, val_accuracy = 0.8787
+Epoch  52: loss = 0.3458, accuracy = 0.8762, val_loss = 0.3611, val_accuracy = 0.8787
+Epoch  53: loss = 0.3481, accuracy = 0.8782, val_loss = 0.3591, val_accuracy = 0.8803
+Epoch  54: loss = 0.3374, accuracy = 0.8817, val_loss = 0.3603, val_accuracy = 0.8780
+Epoch  55: loss = 0.3467, accuracy = 0.8788, val_loss = 0.3598, val_accuracy = 0.8803
+Epoch  56: loss = 0.3450, accuracy = 0.8799, val_loss = 0.3602, val_accuracy = 0.8787
+Epoch  57: loss = 0.3396, accuracy = 0.8820, val_loss = 0.3611, val_accuracy = 0.8760
+Epoch  58: loss = 0.3387, accuracy = 0.8825, val_loss = 0.3601, val_accuracy = 0.8790
+Epoch  59: loss = 0.3360, accuracy = 0.8822, val_loss = 0.3596, val_accuracy = 0.8813
+Epoch  60: loss = 0.3410, accuracy = 0.8812, val_loss = 0.3602, val_accuracy = 0.8803
+
+Model: "sequential"
++--------------------------------------------------------------------------+
+| Layer (type)                    | Output Shape           |       Param # |
+|---------------------------------+------------------------+---------------|
+| rescaling (Rescaling)           | (None, 32, 32, 3)      |             0 |
+|---------------------------------+------------------------+---------------|
+| random_flip (RandomFlip)        | (None, 32, 32, 3)      |             0 |
+|---------------------------------+------------------------+---------------|
+| random_shift (RandomShift)      | (None, 32, 32, 3)      |             0 |
+|---------------------------------+------------------------+---------------|
+| conv2d (Conv2D)                 | (None, 32, 32, 32)     |           896 |
+|---------------------------------+------------------------+---------------|
+| batch_normalization             | (None, 32, 32, 32)     |           128 |
+| (BatchNormalization)            |                        |               |
+|---------------------------------+------------------------+---------------|
+| conv2d_1 (Conv2D)               | (None, 32, 32, 32)     |         9,248 |
+|---------------------------------+------------------------+---------------|
+| batch_normalization_1           | (None, 32, 32, 32)     |           128 |
+| (BatchNormalization)            |                        |               |
+|---------------------------------+------------------------+---------------|
+| max_pooling2d (MaxPooling2D)    | (None, 16, 16, 32)     |             0 |
+|---------------------------------+------------------------+---------------|
+| dropout (Dropout)               | (None, 16, 16, 32)     |             0 |
+|---------------------------------+------------------------+---------------|
+| conv2d_2 (Conv2D)               | (None, 16, 16, 64)     |        18,496 |
+|---------------------------------+------------------------+---------------|
+| batch_normalization_2           | (None, 16, 16, 64)     |           256 |
+| (BatchNormalization)            |                        |               |
+|---------------------------------+------------------------+---------------|
+| conv2d_3 (Conv2D)               | (None, 16, 16, 64)     |        36,928 |
+|---------------------------------+------------------------+---------------|
+| batch_normalization_3           | (None, 16, 16, 64)     |           256 |
+| (BatchNormalization)            |                        |               |
+|---------------------------------+------------------------+---------------|
+| max_pooling2d_1 (MaxPooling2D)  | (None, 8, 8, 64)       |             0 |
+|---------------------------------+------------------------+---------------|
+| dropout_1 (Dropout)             | (None, 8, 8, 64)       |             0 |
+|---------------------------------+------------------------+---------------|
+| conv2d_4 (Conv2D)               | (None, 8, 8, 128)      |        73,856 |
+|---------------------------------+------------------------+---------------|
+| batch_normalization_4           | (None, 8, 8, 128)      |           512 |
+| (BatchNormalization)            |                        |               |
+|---------------------------------+------------------------+---------------|
+| conv2d_5 (Conv2D)               | (None, 8, 8, 128)      |       147,584 |
+|---------------------------------+------------------------+---------------|
+| batch_normalization_5           | (None, 8, 8, 128)      |           512 |
+| (BatchNormalization)            |                        |               |
+|---------------------------------+------------------------+---------------|
+| max_pooling2d_2 (MaxPooling2D)  | (None, 4, 4, 128)      |             0 |
+|---------------------------------+------------------------+---------------|
+| dropout_2 (Dropout)             | (None, 4, 4, 128)      |             0 |
+|---------------------------------+------------------------+---------------|
+| flatten (Flatten)               | (None, 2048)           |             0 |
+|---------------------------------+------------------------+---------------|
+| dense (Dense)                   | (None, 128)            |       262,272 |
+|---------------------------------+------------------------+---------------|
+| dropout_3 (Dropout)             | (None, 128)            |             0 |
+|---------------------------------+------------------------+---------------|
+| dense_1 (Dense)                 | (None, 6)              |           774 |
++--------------------------------------------------------------------------+
+ Total params: 1,653,748 (6.31 MB)
+ Trainable params: 550,950 (2.10 MB)
+ Non-trainable params: 896 (3.50 KB)
+ Optimizer params: 1,101,902 (4.20 MB)
+
+Stopped after 60 epochs, best weights from epoch 53 (lowest val_loss).
+
+Train accuracy: 0.927
+Test set metrics:
+Accuracy: 0.873
+class        precision    recall        F1
+bird             0.886     0.852     0.869
+cat              0.831     0.752     0.790
+deer             0.875     0.907     0.891
+dog              0.838     0.842     0.840
+frog             0.878     0.947     0.911
+horse            0.922     0.935     0.929
+
+Confusion matrix (rows = actual class, columns = predicted class):
+            bird     cat    deer     dog    frog   horse
+bird         852      25      42      26      41      14
+cat           43     752      35      98      50      22
+deer          17      22     907       8      25      21
+dog           19      79      25     842      14      21
+frog          20      17       8       7     947       1
+horse         11      10      19      24       1     935
+
+Saved cifar10_training.png, cifar10_confusion_matrix.png, cifar10_examples.png

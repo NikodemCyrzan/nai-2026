@@ -1,0 +1,57 @@
+sleep: 8000 train / 2000 test samples, 30 features
+class 1 (sleep disorder) share: train 0.250, test 0.249
+
+Epoch   1: loss = 0.5536, accuracy = 0.7254, val_loss = 0.4663, val_accuracy = 0.7912
+Epoch   2: loss = 0.4441, accuracy = 0.7976, val_loss = 0.4391, val_accuracy = 0.8050
+Epoch   3: loss = 0.4259, accuracy = 0.8083, val_loss = 0.4264, val_accuracy = 0.8037
+Epoch   4: loss = 0.4040, accuracy = 0.8167, val_loss = 0.4203, val_accuracy = 0.8050
+Epoch   5: loss = 0.3935, accuracy = 0.8229, val_loss = 0.4183, val_accuracy = 0.8112
+Epoch   6: loss = 0.3865, accuracy = 0.8283, val_loss = 0.4160, val_accuracy = 0.8138
+Epoch   7: loss = 0.3843, accuracy = 0.8275, val_loss = 0.4153, val_accuracy = 0.8112
+Epoch   8: loss = 0.3769, accuracy = 0.8333, val_loss = 0.4151, val_accuracy = 0.8075
+Epoch   9: loss = 0.3822, accuracy = 0.8286, val_loss = 0.4129, val_accuracy = 0.8075
+Epoch  10: loss = 0.3745, accuracy = 0.8347, val_loss = 0.4153, val_accuracy = 0.8062
+Epoch  11: loss = 0.3756, accuracy = 0.8353, val_loss = 0.4136, val_accuracy = 0.8075
+Epoch  12: loss = 0.3694, accuracy = 0.8392, val_loss = 0.4136, val_accuracy = 0.8050
+Epoch  13: loss = 0.3679, accuracy = 0.8397, val_loss = 0.4109, val_accuracy = 0.8037
+Epoch  14: loss = 0.3681, accuracy = 0.8354, val_loss = 0.4150, val_accuracy = 0.8012
+Epoch  15: loss = 0.3673, accuracy = 0.8367, val_loss = 0.4111, val_accuracy = 0.8062
+Epoch  16: loss = 0.3684, accuracy = 0.8400, val_loss = 0.4133, val_accuracy = 0.8050
+Epoch  17: loss = 0.3637, accuracy = 0.8439, val_loss = 0.4152, val_accuracy = 0.8075
+Epoch  18: loss = 0.3601, accuracy = 0.8451, val_loss = 0.4154, val_accuracy = 0.8112
+Epoch  19: loss = 0.3626, accuracy = 0.8399, val_loss = 0.4143, val_accuracy = 0.8087
+Epoch  20: loss = 0.3614, accuracy = 0.8413, val_loss = 0.4176, val_accuracy = 0.8037
+Epoch  21: loss = 0.3565, accuracy = 0.8439, val_loss = 0.4155, val_accuracy = 0.8087
+Epoch  22: loss = 0.3592, accuracy = 0.8443, val_loss = 0.4197, val_accuracy = 0.8012
+Epoch  23: loss = 0.3579, accuracy = 0.8425, val_loss = 0.4148, val_accuracy = 0.8062
+
+Model: "sequential"
++--------------------------------------------------------------------------+
+| Layer (type)                    | Output Shape           |       Param # |
+|---------------------------------+------------------------+---------------|
+| normalization (Normalization)   | (None, 30)             |            61 |
+|---------------------------------+------------------------+---------------|
+| dense (Dense)                   | (None, 32)             |           992 |
+|---------------------------------+------------------------+---------------|
+| dropout (Dropout)               | (None, 32)             |             0 |
+|---------------------------------+------------------------+---------------|
+| dense_1 (Dense)                 | (None, 16)             |           528 |
+|---------------------------------+------------------------+---------------|
+| dropout_1 (Dropout)             | (None, 16)             |             0 |
+|---------------------------------+------------------------+---------------|
+| dense_2 (Dense)                 | (None, 1)              |            17 |
++--------------------------------------------------------------------------+
+ Total params: 4,674 (18.26 KB)
+ Trainable params: 1,537 (6.00 KB)
+ Non-trainable params: 61 (244.00 B)
+ Optimizer params: 3,076 (12.02 KB)
+
+Stopped after 23 epochs, best weights from epoch 13 (lowest val_loss).
+Saved sleep_training.png
+
+| Model | Train acc | Test acc | Precision | Recall | F1 |
+|---|---|---|---|---|---|
+| Decision tree (gini, max_depth=5) | 0.840 | 0.840 | 0.745 | 0.545 | 0.630 |
+| SVM (linear, C=1) | 0.833 | 0.852 | 0.784 | 0.561 | 0.654 |
+| SVM (rbf, gamma=0.05) | 0.886 | 0.841 | 0.783 | 0.499 | 0.610 |
+| Neural network (32-16) | 0.844 | 0.849 | 0.782 | 0.547 | 0.644 |

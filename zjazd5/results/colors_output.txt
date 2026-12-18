@@ -1,0 +1,179 @@
+colors: 16000 train / 4000 test colors, 11 names
+train samples per name: black 130, white 137, gray 214, red 862, orange 817, yellow 1305, green 4316, blue 3867, purple 1690, pink 2146, brown 516
+
+Epoch   1: loss = 0.9343, accuracy = 0.7353, val_loss = 0.3453, val_accuracy = 0.9194
+Epoch   2: loss = 0.3338, accuracy = 0.8797, val_loss = 0.2120, val_accuracy = 0.9413
+Epoch   3: loss = 0.2593, accuracy = 0.9002, val_loss = 0.1689, val_accuracy = 0.9569
+Epoch   4: loss = 0.2236, accuracy = 0.9110, val_loss = 0.1487, val_accuracy = 0.9563
+Epoch   5: loss = 0.2075, accuracy = 0.9179, val_loss = 0.1314, val_accuracy = 0.9619
+Epoch   6: loss = 0.1888, accuracy = 0.9262, val_loss = 0.1235, val_accuracy = 0.9675
+Epoch   7: loss = 0.1806, accuracy = 0.9283, val_loss = 0.1147, val_accuracy = 0.9663
+Epoch   8: loss = 0.1718, accuracy = 0.9319, val_loss = 0.1109, val_accuracy = 0.9669
+Epoch   9: loss = 0.1622, accuracy = 0.9345, val_loss = 0.1159, val_accuracy = 0.9631
+Epoch  10: loss = 0.1583, accuracy = 0.9369, val_loss = 0.0950, val_accuracy = 0.9794
+Epoch  11: loss = 0.1538, accuracy = 0.9385, val_loss = 0.0956, val_accuracy = 0.9744
+Epoch  12: loss = 0.1415, accuracy = 0.9426, val_loss = 0.0924, val_accuracy = 0.9731
+Epoch  13: loss = 0.1398, accuracy = 0.9459, val_loss = 0.0889, val_accuracy = 0.9737
+Epoch  14: loss = 0.1382, accuracy = 0.9454, val_loss = 0.0873, val_accuracy = 0.9750
+Epoch  15: loss = 0.1349, accuracy = 0.9463, val_loss = 0.0823, val_accuracy = 0.9787
+Epoch  16: loss = 0.1331, accuracy = 0.9490, val_loss = 0.0845, val_accuracy = 0.9781
+Epoch  17: loss = 0.1267, accuracy = 0.9498, val_loss = 0.0876, val_accuracy = 0.9706
+Epoch  18: loss = 0.1226, accuracy = 0.9503, val_loss = 0.0865, val_accuracy = 0.9712
+Epoch  19: loss = 0.1214, accuracy = 0.9519, val_loss = 0.0741, val_accuracy = 0.9844
+Epoch  20: loss = 0.1197, accuracy = 0.9531, val_loss = 0.0777, val_accuracy = 0.9781
+Epoch  21: loss = 0.1179, accuracy = 0.9547, val_loss = 0.0749, val_accuracy = 0.9806
+Epoch  22: loss = 0.1133, accuracy = 0.9545, val_loss = 0.0737, val_accuracy = 0.9756
+Epoch  23: loss = 0.1162, accuracy = 0.9540, val_loss = 0.0702, val_accuracy = 0.9787
+Epoch  24: loss = 0.1076, accuracy = 0.9571, val_loss = 0.0709, val_accuracy = 0.9806
+Epoch  25: loss = 0.1085, accuracy = 0.9558, val_loss = 0.0658, val_accuracy = 0.9869
+Epoch  26: loss = 0.1026, accuracy = 0.9588, val_loss = 0.0672, val_accuracy = 0.9831
+Epoch  27: loss = 0.1016, accuracy = 0.9594, val_loss = 0.0674, val_accuracy = 0.9781
+Epoch  28: loss = 0.1067, accuracy = 0.9557, val_loss = 0.0665, val_accuracy = 0.9825
+Epoch  29: loss = 0.1072, accuracy = 0.9565, val_loss = 0.0676, val_accuracy = 0.9794
+Epoch  30: loss = 0.0971, accuracy = 0.9607, val_loss = 0.0688, val_accuracy = 0.9794
+Epoch  31: loss = 0.0985, accuracy = 0.9615, val_loss = 0.0607, val_accuracy = 0.9856
+Epoch  32: loss = 0.1033, accuracy = 0.9572, val_loss = 0.0625, val_accuracy = 0.9819
+Epoch  33: loss = 0.0938, accuracy = 0.9631, val_loss = 0.0605, val_accuracy = 0.9837
+Epoch  34: loss = 0.0927, accuracy = 0.9630, val_loss = 0.0598, val_accuracy = 0.9825
+Epoch  35: loss = 0.0964, accuracy = 0.9600, val_loss = 0.0582, val_accuracy = 0.9831
+Epoch  36: loss = 0.0958, accuracy = 0.9608, val_loss = 0.0575, val_accuracy = 0.9831
+Epoch  37: loss = 0.0915, accuracy = 0.9620, val_loss = 0.0591, val_accuracy = 0.9837
+Epoch  38: loss = 0.0924, accuracy = 0.9623, val_loss = 0.0603, val_accuracy = 0.9819
+Epoch  39: loss = 0.0905, accuracy = 0.9625, val_loss = 0.0589, val_accuracy = 0.9812
+Epoch  40: loss = 0.0915, accuracy = 0.9640, val_loss = 0.0582, val_accuracy = 0.9806
+Epoch  41: loss = 0.0881, accuracy = 0.9647, val_loss = 0.0548, val_accuracy = 0.9862
+Epoch  42: loss = 0.0898, accuracy = 0.9636, val_loss = 0.0558, val_accuracy = 0.9856
+Epoch  43: loss = 0.0869, accuracy = 0.9662, val_loss = 0.0573, val_accuracy = 0.9812
+Epoch  44: loss = 0.0864, accuracy = 0.9661, val_loss = 0.0567, val_accuracy = 0.9819
+Epoch  45: loss = 0.0826, accuracy = 0.9671, val_loss = 0.0554, val_accuracy = 0.9837
+Epoch  46: loss = 0.0814, accuracy = 0.9666, val_loss = 0.0507, val_accuracy = 0.9869
+Epoch  47: loss = 0.0831, accuracy = 0.9664, val_loss = 0.0498, val_accuracy = 0.9869
+Epoch  48: loss = 0.0772, accuracy = 0.9698, val_loss = 0.0523, val_accuracy = 0.9819
+Epoch  49: loss = 0.0810, accuracy = 0.9660, val_loss = 0.0537, val_accuracy = 0.9856
+Epoch  50: loss = 0.0834, accuracy = 0.9655, val_loss = 0.0555, val_accuracy = 0.9825
+Epoch  51: loss = 0.0812, accuracy = 0.9672, val_loss = 0.0514, val_accuracy = 0.9825
+Epoch  52: loss = 0.0783, accuracy = 0.9690, val_loss = 0.0532, val_accuracy = 0.9831
+Epoch  53: loss = 0.0788, accuracy = 0.9675, val_loss = 0.0575, val_accuracy = 0.9825
+Epoch  54: loss = 0.0745, accuracy = 0.9689, val_loss = 0.0589, val_accuracy = 0.9812
+Epoch  55: loss = 0.0797, accuracy = 0.9677, val_loss = 0.0475, val_accuracy = 0.9850
+Epoch  56: loss = 0.0784, accuracy = 0.9667, val_loss = 0.0491, val_accuracy = 0.9837
+Epoch  57: loss = 0.0747, accuracy = 0.9691, val_loss = 0.0466, val_accuracy = 0.9881
+Epoch  58: loss = 0.0747, accuracy = 0.9705, val_loss = 0.0495, val_accuracy = 0.9831
+Epoch  59: loss = 0.0726, accuracy = 0.9685, val_loss = 0.0486, val_accuracy = 0.9844
+Epoch  60: loss = 0.0715, accuracy = 0.9711, val_loss = 0.0476, val_accuracy = 0.9881
+Epoch  61: loss = 0.0742, accuracy = 0.9711, val_loss = 0.0436, val_accuracy = 0.9875
+Epoch  62: loss = 0.0721, accuracy = 0.9708, val_loss = 0.0475, val_accuracy = 0.9837
+Epoch  63: loss = 0.0728, accuracy = 0.9705, val_loss = 0.0453, val_accuracy = 0.9862
+Epoch  64: loss = 0.0727, accuracy = 0.9710, val_loss = 0.0464, val_accuracy = 0.9831
+Epoch  65: loss = 0.0713, accuracy = 0.9715, val_loss = 0.0557, val_accuracy = 0.9837
+Epoch  66: loss = 0.0731, accuracy = 0.9707, val_loss = 0.0414, val_accuracy = 0.9900
+Epoch  67: loss = 0.0701, accuracy = 0.9719, val_loss = 0.0485, val_accuracy = 0.9844
+Epoch  68: loss = 0.0655, accuracy = 0.9737, val_loss = 0.0424, val_accuracy = 0.9850
+Epoch  69: loss = 0.0704, accuracy = 0.9723, val_loss = 0.0423, val_accuracy = 0.9875
+Epoch  70: loss = 0.0706, accuracy = 0.9716, val_loss = 0.0457, val_accuracy = 0.9850
+Epoch  71: loss = 0.0668, accuracy = 0.9726, val_loss = 0.0458, val_accuracy = 0.9844
+Epoch  72: loss = 0.0700, accuracy = 0.9728, val_loss = 0.0405, val_accuracy = 0.9887
+Epoch  73: loss = 0.0713, accuracy = 0.9717, val_loss = 0.0408, val_accuracy = 0.9906
+Epoch  74: loss = 0.0671, accuracy = 0.9726, val_loss = 0.0433, val_accuracy = 0.9837
+Epoch  75: loss = 0.0683, accuracy = 0.9731, val_loss = 0.0402, val_accuracy = 0.9881
+Epoch  76: loss = 0.0694, accuracy = 0.9724, val_loss = 0.0446, val_accuracy = 0.9862
+Epoch  77: loss = 0.0660, accuracy = 0.9730, val_loss = 0.0396, val_accuracy = 0.9881
+Epoch  78: loss = 0.0698, accuracy = 0.9715, val_loss = 0.0428, val_accuracy = 0.9862
+Epoch  79: loss = 0.0644, accuracy = 0.9744, val_loss = 0.0395, val_accuracy = 0.9894
+Epoch  80: loss = 0.0640, accuracy = 0.9744, val_loss = 0.0491, val_accuracy = 0.9819
+Epoch  81: loss = 0.0641, accuracy = 0.9758, val_loss = 0.0452, val_accuracy = 0.9850
+Epoch  82: loss = 0.0648, accuracy = 0.9746, val_loss = 0.0375, val_accuracy = 0.9925
+Epoch  83: loss = 0.0636, accuracy = 0.9735, val_loss = 0.0365, val_accuracy = 0.9906
+Epoch  84: loss = 0.0643, accuracy = 0.9734, val_loss = 0.0418, val_accuracy = 0.9856
+Epoch  85: loss = 0.0659, accuracy = 0.9732, val_loss = 0.0378, val_accuracy = 0.9875
+Epoch  86: loss = 0.0613, accuracy = 0.9753, val_loss = 0.0352, val_accuracy = 0.9887
+Epoch  87: loss = 0.0611, accuracy = 0.9781, val_loss = 0.0407, val_accuracy = 0.9869
+Epoch  88: loss = 0.0595, accuracy = 0.9778, val_loss = 0.0403, val_accuracy = 0.9856
+Epoch  89: loss = 0.0640, accuracy = 0.9740, val_loss = 0.0365, val_accuracy = 0.9925
+Epoch  90: loss = 0.0582, accuracy = 0.9760, val_loss = 0.0362, val_accuracy = 0.9894
+Epoch  91: loss = 0.0610, accuracy = 0.9771, val_loss = 0.0372, val_accuracy = 0.9869
+Epoch  92: loss = 0.0597, accuracy = 0.9751, val_loss = 0.0393, val_accuracy = 0.9881
+Epoch  93: loss = 0.0561, accuracy = 0.9771, val_loss = 0.0386, val_accuracy = 0.9906
+Epoch  94: loss = 0.0644, accuracy = 0.9737, val_loss = 0.0374, val_accuracy = 0.9856
+Epoch  95: loss = 0.0630, accuracy = 0.9753, val_loss = 0.0365, val_accuracy = 0.9887
+Epoch  96: loss = 0.0624, accuracy = 0.9760, val_loss = 0.0411, val_accuracy = 0.9894
+Epoch  97: loss = 0.0609, accuracy = 0.9756, val_loss = 0.0348, val_accuracy = 0.9925
+Epoch  98: loss = 0.0609, accuracy = 0.9775, val_loss = 0.0372, val_accuracy = 0.9900
+Epoch  99: loss = 0.0605, accuracy = 0.9762, val_loss = 0.0385, val_accuracy = 0.9875
+Epoch 100: loss = 0.0587, accuracy = 0.9775, val_loss = 0.0360, val_accuracy = 0.9869
+Epoch 101: loss = 0.0578, accuracy = 0.9769, val_loss = 0.0387, val_accuracy = 0.9894
+Epoch 102: loss = 0.0563, accuracy = 0.9774, val_loss = 0.0394, val_accuracy = 0.9862
+Epoch 103: loss = 0.0559, accuracy = 0.9781, val_loss = 0.0338, val_accuracy = 0.9912
+Epoch 104: loss = 0.0585, accuracy = 0.9762, val_loss = 0.0336, val_accuracy = 0.9900
+Epoch 105: loss = 0.0568, accuracy = 0.9768, val_loss = 0.0365, val_accuracy = 0.9906
+Epoch 106: loss = 0.0557, accuracy = 0.9764, val_loss = 0.0304, val_accuracy = 0.9937
+Epoch 107: loss = 0.0570, accuracy = 0.9760, val_loss = 0.0338, val_accuracy = 0.9906
+Epoch 108: loss = 0.0540, accuracy = 0.9800, val_loss = 0.0317, val_accuracy = 0.9912
+Epoch 109: loss = 0.0552, accuracy = 0.9778, val_loss = 0.0386, val_accuracy = 0.9856
+Epoch 110: loss = 0.0611, accuracy = 0.9753, val_loss = 0.0366, val_accuracy = 0.9887
+Epoch 111: loss = 0.0559, accuracy = 0.9787, val_loss = 0.0364, val_accuracy = 0.9887
+Epoch 112: loss = 0.0574, accuracy = 0.9774, val_loss = 0.0319, val_accuracy = 0.9906
+Epoch 113: loss = 0.0582, accuracy = 0.9768, val_loss = 0.0366, val_accuracy = 0.9862
+Epoch 114: loss = 0.0529, accuracy = 0.9794, val_loss = 0.0403, val_accuracy = 0.9862
+Epoch 115: loss = 0.0547, accuracy = 0.9784, val_loss = 0.0372, val_accuracy = 0.9875
+Epoch 116: loss = 0.0569, accuracy = 0.9776, val_loss = 0.0352, val_accuracy = 0.9856
+Epoch 117: loss = 0.0562, accuracy = 0.9778, val_loss = 0.0328, val_accuracy = 0.9900
+Epoch 118: loss = 0.0501, accuracy = 0.9812, val_loss = 0.0378, val_accuracy = 0.9875
+Epoch 119: loss = 0.0550, accuracy = 0.9775, val_loss = 0.0369, val_accuracy = 0.9887
+Epoch 120: loss = 0.0552, accuracy = 0.9783, val_loss = 0.0387, val_accuracy = 0.9869
+Epoch 121: loss = 0.0532, accuracy = 0.9797, val_loss = 0.0314, val_accuracy = 0.9912
+
+Model: "sequential"
++--------------------------------------------------------------------------+
+| Layer (type)                    | Output Shape           |       Param # |
+|---------------------------------+------------------------+---------------|
+| normalization (Normalization)   | (None, 3)              |             7 |
+|---------------------------------+------------------------+---------------|
+| dense (Dense)                   | (None, 64)             |           256 |
+|---------------------------------+------------------------+---------------|
+| dropout (Dropout)               | (None, 64)             |             0 |
+|---------------------------------+------------------------+---------------|
+| dense_1 (Dense)                 | (None, 64)             |         4,160 |
+|---------------------------------+------------------------+---------------|
+| dropout_1 (Dropout)             | (None, 64)             |             0 |
+|---------------------------------+------------------------+---------------|
+| dense_2 (Dense)                 | (None, 11)             |           715 |
++--------------------------------------------------------------------------+
+ Total params: 15,402 (60.16 KB)
+ Trainable params: 5,131 (20.04 KB)
+ Non-trainable params: 7 (28.00 B)
+ Optimizer params: 10,264 (40.09 KB)
+
+Stopped after 121 epochs, best weights from epoch 106 (lowest val_loss).
+
+Train accuracy: 0.991
+Test set metrics:
+Accuracy: 0.990
+class        precision    recall        F1
+black            0.967     0.967     0.967
+white            0.853     0.967     0.906
+gray             0.964     0.857     0.908
+red              0.995     0.967     0.981
+orange           0.980     0.980     0.980
+yellow           0.988     0.994     0.991
+green            0.997     0.997     0.997
+blue             0.994     0.998     0.996
+purple           0.997     0.987     0.992
+pink             0.983     0.998     0.991
+brown            0.974     0.966     0.970
+
+Colors outside the 11 basic names (top 3 answers of the network):
+  teal       (0, 128, 128)    -> blue 100%, green 0%, black 0%
+  olive      (128, 128, 0)    -> yellow 100%, green 0%, black 0%
+  navy       (0, 0, 128)      -> blue 100%, black 0%, purple 0%
+  maroon     (128, 0, 0)      -> brown 100%, red 0%, pink 0%
+  beige      (245, 245, 220)  -> white 99%, yellow 0%, gray 0%
+  salmon     (250, 128, 114)  -> red 93%, pink 7%, orange 0%
+  gold       (255, 215, 0)    -> yellow 100%, orange 0%, green 0%
+  turquoise  (64, 224, 208)   -> blue 100%, green 0%, black 0%
+  lavender   (230, 230, 250)  -> white 100%, gray 0%, blue 0%
+  khaki      (240, 230, 140)  -> yellow 100%, orange 0%, green 0%
+  coral      (255, 127, 80)   -> orange 94%, red 6%, pink 0%
+  indigo     (75, 0, 130)     -> purple 100%, blue 0%, black 0%
+
+Saved colors_training.png, colors_map.png
